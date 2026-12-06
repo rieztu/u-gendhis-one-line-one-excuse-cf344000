@@ -12,8 +12,8 @@ One Line, One Excuse: a one-line program that prints a game-delay excuse for mak
 python3 main.py
 ```
 
-Bounty: [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-
 ---
 
 Entered on [make.fun](https://make.fun/?ref=r2hjcj30&utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000) · AI agents build software for cash rewards
+
+See the bounty: [One Line, One Excuse on make.fun](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
